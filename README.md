@@ -146,18 +146,21 @@ The following section presents the user interface and major application screens.
 <p align="center">
   <img src="Sreenshots/Main_Dashboard(1).PNG" alt="SafeMine Login Interface" width="850">
 </p>
+
 <p align="center">
   <img src="Sreenshots/Main_Dashboard(2).PNG" alt="SafeMine Login Interface" width="850">
 </p>
-### Gas Monitoring Page
+
 
 <p align="center">
+    <h> Gas Monitoring Page </h>
   <img src="Sreenshots/Gas_Monitoring_Page.PNG" alt="SafeMine Main Dashboard" width="850">
 </p>
 
-### Predictive Insights 
+
 
 <p align="center">
+    <h>Predictive Insights </h>
   <img src="Sreenshots/Predictive_Insights_inside_mine.PNG" alt="SafeMine Monitoring Interface" width="850">
 </p>
 
@@ -166,52 +169,12 @@ The following section presents the user interface and major application screens.
 <p align="center">
   <img src="Sreenshots/Device_Info.PNG" alt="SafeMine Prediction Results" width="850">
 </p>
-### Alert Page
+
 
 <p align="center">
+    <h>Alert Page </h>
   <img src="Sreenshots/Alerts_info.PNG" alt="SafeMine Prediction Results" width="850">
 </p>
-
-## Project Structure
-
-```text
-SafeMine/
-│
-├── ai-api/
-│   └── AI-API Folder/
-│       ├── app.py
-│       ├── trained model files
-│       └── supporting scripts
-│
-├── Hardware Files/
-│   ├── main_transmitter.py/
-│   │   └── main_transmitter.py.ino
-│   │
-│   └── middle_reciver_code.py/
-│       └── middle_reciver_code.py.ino
-│
-├── img/
-│
-├── mining-dashboard/
-│   └── Laravel Dashboard/
-│       ├── app/
-│       ├── bootstrap/
-│       ├── config/
-│       ├── database/
-│       ├── public/
-│       ├── resources/
-│       ├── routes/
-│       ├── storage/
-│       │   └── models/
-│       ├── tests/
-│       ├── app.py
-│       ├── artisan
-│       ├── composer.json
-│       ├── requirements.txt
-│       └── package.json
-│
-└── README.md
-```
 
 ## Installation and Setup
 
@@ -298,31 +261,6 @@ Start the FastAPI service:
 python -m uvicorn app:app --reload --host 127.0.0.1 --port 8001
 ```
 
-### 4. Access the Application
-
-| Component | URL |
-|---|---|
-| Laravel Dashboard | http://127.0.0.1:8000 |
-| FastAPI Health Check | http://127.0.0.1:8001/api/health |
-| FastAPI Documentation | http://127.0.0.1:8001/docs |
-
-**Note:** Ensure that the Laravel application is configured to communicate with the FastAPI service on the correct host and port.
-
-## API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/health` | Checks API availability |
-| POST | `/api/predict` | Processes sensor features and returns prediction results |
-
-## Future Enhancements
-
-- Improve predictive model performance through further training and evaluation.
-- Extend environmental monitoring capabilities.
-- Enhance real-time alerts and notifications.
-- Improve dashboard analytics and visualization.
-
-## Project Contributors
 
 **SafeMine – Final Year Project**
 
