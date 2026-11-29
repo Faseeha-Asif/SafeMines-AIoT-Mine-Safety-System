@@ -88,7 +88,7 @@ SafeMine consists of three main layers:
 3. **Application Layer:** Provides a web-based dashboard and communicates with the machine learning API.
 
 <p align="center">
-  <img src="Screenshots/System_Design.PNG" alt="SafeMine System Architecture" width="850">
+  <img src="SafeMines-AIoT-Mine-Safety-System/Sreenshots/System_Design.PNG" alt="SafeMine System Architecture" width="850">
 </p>
 
 ## Technologies Used
