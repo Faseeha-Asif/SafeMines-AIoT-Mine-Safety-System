@@ -126,7 +126,7 @@ The project integrates trained machine learning models and preprocessing compone
 6. Generate an LSTM prediction.
 7. Return the prediction results through the API.
 
-## Hardware Implementation
+### Hardware Implementation
 
 The hardware component is responsible for sensor data communication.
 
@@ -137,7 +137,7 @@ The repository includes the following Arduino programs:
 
 These programs implement the transmitter and receiver functionality used in the hardware communication setup.
 
-## Dashboard Screenshots
+### Dashboard Screenshots
 
 The following section presents the user interface and major application screens.
 
@@ -151,9 +151,10 @@ The following section presents the user interface and major application screens.
   <img src="Sreenshots/Main_Dashboard(2).PNG" alt="SafeMine Login Interface" width="850">
 </p>
 
+### Gas Monitoring Page
 
 <p align="center">
-    <h> Gas Monitoring Page </h>
+  
   <img src="Sreenshots/Gas_Monitoring_Page.PNG" alt="SafeMine Main Dashboard" width="850">
 </p>
 
@@ -171,8 +172,9 @@ The following section presents the user interface and major application screens.
 </p>
 
 
+### Alert Page
 <p align="center">
-    <h>Alert Page </h>
+    
   <img src="Sreenshots/Alerts_info.PNG" alt="SafeMine Prediction Results" width="850">
 </p>
 
@@ -273,8 +275,5 @@ python -m uvicorn app:app --reload --host 127.0.0.1 --port 8001
 
 <div align="center">
 
-### SafeMine
-
-**Supporting Safer Mining Through Technology**
 
 </div>
