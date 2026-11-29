@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ⛏️ SafeMine
+# SafeMine
 
 ### Smart Mining Safety Monitoring System
 
@@ -24,27 +24,29 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 **SafeMine** is a Final Year Project designed to support mining safety through the integration of Internet of Things (IoT), Machine Learning, and web-based monitoring technologies.
 
 The system collects environmental data through hardware sensing components, processes the collected information using trained machine learning models, and presents monitoring and prediction results through a centralized web dashboard.
 
-SafeMine aims to help identify unusual environmental patterns and provide predictive insights that can support safer mining operations.
+SafeMine aims to identify unusual environmental patterns and provide predictive insights that can support safer mining operations.
 
-## ✨ Key Features
+## Key Features
 
 <table>
 <tr>
 <td width="50%">
 
-### 🌡️ Sensor-Based Monitoring
+### Sensor-Based Monitoring
+
 Collects environmental readings through the hardware sensing unit.
 
 </td>
 <td width="50%">
 
-### 📡 Hardware Communication
+### Hardware Communication
+
 Uses transmitter and receiver modules to transfer sensor data.
 
 </td>
@@ -52,13 +54,15 @@ Uses transmitter and receiver modules to transfer sensor data.
 <tr>
 <td width="50%">
 
-### 🤖 Machine Learning
+### Machine Learning Integration
+
 Integrates trained models for environmental data analysis.
 
 </td>
 <td width="50%">
 
-### 🚨 Anomaly Detection
+### Anomaly Detection
+
 Uses Isolation Forest to identify unusual data patterns.
 
 </td>
@@ -66,20 +70,22 @@ Uses Isolation Forest to identify unusual data patterns.
 <tr>
 <td width="50%">
 
-### 🔮 Future Risk Prediction
+### Future Risk Prediction
+
 Uses an LSTM model to generate predictions from processed sensor features.
 
 </td>
 <td width="50%">
 
-### 📊 Web Dashboard
+### Web-Based Dashboard
+
 Provides a centralized interface for monitoring and accessing system information.
 
 </td>
 </tr>
 </table>
 
-## 🏗️ System Architecture
+## System Architecture
 
 SafeMine consists of three main layers:
 
@@ -87,12 +93,11 @@ SafeMine consists of three main layers:
 2. **Machine Learning Layer:** Processes sensor data, performs anomaly detection, and generates LSTM predictions.
 3. **Application Layer:** Provides a web-based dashboard and communicates with the machine learning API.
 
-<!-- Add your system architecture diagram here -->
 <p align="center">
   <img src="img/system_architecture.png" alt="SafeMine System Architecture" width="850">
 </p>
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Category | Technologies |
 |---|---|
@@ -103,14 +108,14 @@ SafeMine consists of three main layers:
 | Data Processing | NumPy, Joblib |
 | Frontend | HTML, CSS, JavaScript, Blade |
 | Database | MySQL |
-| Hardware | Arduino |
-| Model Formats | `.pkl`, `.keras` |
+| Hardware Programming | Arduino |
+| Model Formats | Pickle, Keras |
 
-## 🤖 Machine Learning Implementation
+## Machine Learning Implementation
 
-The project integrates machine learning models and preprocessing components for data analysis.
+The project integrates trained machine learning models and preprocessing components for data analysis.
 
-| Component | Purpose |
+| Model / Component | Purpose |
 |---|---|
 | Isolation Forest | Detects anomalous patterns |
 | LSTM | Generates future predictions |
@@ -119,15 +124,15 @@ The project integrates machine learning models and preprocessing components for 
 
 ### Prediction Workflow
 
-- Receive sensor features through the API.
-- Convert incoming data into a numerical array.
-- Handle missing values using the trained imputer.
-- Scale the processed features.
-- Perform anomaly detection using Isolation Forest.
-- Generate an LSTM prediction.
-- Return the prediction results through the API.
+1. Receive sensor features through the API.
+2. Convert incoming data into a numerical array.
+3. Handle missing values using the trained imputer.
+4. Scale the processed features.
+5. Perform anomaly detection using Isolation Forest.
+6. Generate an LSTM prediction.
+7. Return the prediction results through the API.
 
-## 🔌 Hardware Implementation
+## Hardware Implementation
 
 The hardware component is responsible for sensor data communication.
 
@@ -138,9 +143,9 @@ The repository includes the following Arduino programs:
 
 These programs implement the transmitter and receiver functionality used in the hardware communication setup.
 
-## 🖥️ Dashboard Preview
+## Dashboard Screenshots
 
-<!-- Replace these filenames with your actual screenshot filenames -->
+The following section presents the user interface and major application screens.
 
 ### Login Interface
 
@@ -166,7 +171,7 @@ These programs implement the transmitter and receiver functionality used in the 
   <img src="screenshots/prediction.png" alt="SafeMine Prediction Results" width="850">
 </p>
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 SafeMine/
@@ -207,11 +212,11 @@ SafeMine/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### Prerequisites
 
-Make sure the following tools are installed:
+Ensure that the following tools are installed:
 
 - PHP
 - Composer
@@ -227,7 +232,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 cd SafeMine
 ```
 
-### 2. Configure Laravel
+### 2. Configure the Laravel Dashboard
 
 ```bash
 cd "mining-dashboard/Laravel Dashboard"
@@ -302,35 +307,35 @@ python -m uvicorn app:app --reload --host 127.0.0.1 --port 8001
 
 **Note:** Ensure that the Laravel application is configured to communicate with the FastAPI service on the correct host and port.
 
-## 🔗 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
 | GET | `/api/health` | Checks API availability |
 | POST | `/api/predict` | Processes sensor features and returns prediction results |
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - Improve predictive model performance through further training and evaluation.
 - Extend environmental monitoring capabilities.
 - Enhance real-time alerts and notifications.
 - Improve dashboard analytics and visualization.
 
-## 👩‍💻 Project Contributors
+## Project Contributors
 
 **SafeMine – Final Year Project**
 
 - **Project Type:** Team Project
 - **Developer Contribution:** Hardware implementation, machine learning integration, and dashboard development.
 
-<!-- Add contributor names and GitHub profiles here -->
+<!-- Add contributor names and GitHub profile links here -->
 
 ---
 
 <div align="center">
 
-### ⛏️ SafeMine
+### SafeMine
 
-**Technology for Smarter and Safer Mining**
+**Supporting Safer Mining Through Technology**
 
 </div>
