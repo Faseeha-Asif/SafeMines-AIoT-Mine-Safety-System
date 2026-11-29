@@ -6,11 +6,6 @@
 ### Smart Mining Safety Monitoring System
 
 **An IoT and Machine Learning Based Approach to Mining Safety**
-
-<p>
-  <img src="img/module_table_top.png" alt="SafeMine Project" width="750">
-</p>
-
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
@@ -94,7 +89,7 @@ SafeMine consists of three main layers:
 3. **Application Layer:** Provides a web-based dashboard and communicates with the machine learning API.
 
 <p align="center">
-  <img src="img/system_architecture.png" alt="SafeMine System Architecture" width="850">
+  <img src="" alt="SafeMine System Architecture" width="850">
 </p>
 
 ## Technologies Used
