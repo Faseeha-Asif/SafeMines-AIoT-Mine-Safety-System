@@ -88,7 +88,7 @@ SafeMine consists of three main layers:
 3. **Application Layer:** Provides a web-based dashboard and communicates with the machine learning API.
 
 <p align="center">
-  <img src="SafeMines-AIoT-Mine-Safety-System/Sreenshots/System_Design.PNG" alt="SafeMine System Architecture" width="850">
+  <img src="Sreenshots/System_Design.PNG" alt="SafeMine System Architecture" width="850">
 </p>
 
 ## Technologies Used
@@ -141,28 +141,35 @@ These programs implement the transmitter and receiver functionality used in the 
 
 The following section presents the user interface and major application screens.
 
-### Login Interface
-
-<p align="center">
-  <img src="screenshots/login.png" alt="SafeMine Login Interface" width="850">
-</p>
-
 ### Main Dashboard
 
 <p align="center">
-  <img src="screenshots/dashboard.png" alt="SafeMine Main Dashboard" width="850">
+  <img src="Sreenshots/Main_Dashboard(1).PNG" alt="SafeMine Login Interface" width="850">
 </p>
-
-### Monitoring Interface
+<p align="center">
+  <img src="Sreenshots/Main_Dashboard(2).PNG" alt="SafeMine Login Interface" width="850">
+</p>
+### Gas Monitoring Page
 
 <p align="center">
-  <img src="screenshots/monitoring.png" alt="SafeMine Monitoring Interface" width="850">
+  <img src="Sreenshots/Gas_Monitoring_Page.PNG" alt="SafeMine Main Dashboard" width="850">
 </p>
 
-### Prediction Results
+### Predictive Insights 
 
 <p align="center">
-  <img src="screenshots/prediction.png" alt="SafeMine Prediction Results" width="850">
+  <img src="Sreenshots/Predictive_Insights_inside_mine.PNG" alt="SafeMine Monitoring Interface" width="850">
+</p>
+
+### Device Info
+
+<p align="center">
+  <img src="Sreenshots/Device_Info.PNG" alt="SafeMine Prediction Results" width="850">
+</p>
+### Alert Page
+
+<p align="center">
+  <img src="Sreenshots/Alerts_info.PNG" alt="SafeMine Prediction Results" width="850">
 </p>
 
 ## Project Structure
